@@ -1,17 +1,20 @@
 import Image from "next/image";
 import { SectionShell } from "@/components/layout/section-shell";
+import { siteConfig } from "@/config/site";
 import { skillGroups } from "@/content/portfolio";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { SurfaceCard } from "@/components/ui/surface-card";
 import { AnimateIn, StaggerContainer, StaggerItem } from "@/components/ui/animate-in";
 
+const assetPath = (path: string) => `${siteConfig.basePath}${path}`;
+
 const platformLogos = [
-  { label: "Android", src: "/logos/android.svg" },
-  { label: "Kotlin", src: "/logos/kotlin.svg" },
-  { label: "AWS", src: "/logos/aws.svg", imageClassName: "scale-[1.15]" },
-  { label: "GitHub", src: "/logos/github.svg" },
-  { label: "Jira", src: "/logos/jira.svg" },
-  { label: "Azure DevOps", src: "/logos/azure-devops.svg" }
+  { label: "Android", src: assetPath("/logos/android.svg") },
+  { label: "Kotlin", src: assetPath("/logos/kotlin.svg") },
+  { label: "AWS", src: assetPath("/logos/aws.svg"), imageClassName: "scale-[1.15]" },
+  { label: "GitHub", src: assetPath("/logos/github.svg") },
+  { label: "Jira", src: assetPath("/logos/jira.svg") },
+  { label: "Azure DevOps", src: assetPath("/logos/azure-devops.svg") }
 ];
 
 export function SkillsSection() {

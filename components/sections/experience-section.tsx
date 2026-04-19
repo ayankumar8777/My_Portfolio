@@ -1,14 +1,17 @@
 import Image from "next/image";
 import { SectionShell } from "@/components/layout/section-shell";
 import { experiences } from "@/content/portfolio";
+import { siteConfig } from "@/config/site";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { SurfaceCard } from "@/components/ui/surface-card";
 import { AnimateIn } from "@/components/ui/animate-in";
 
+const assetPath = (path: string) => `${siteConfig.basePath}${path}`;
+
 const companyLogoMap: Record<string, { src: string; alt: string; objectClassName?: string }> = {
-  "Standard Chartered": { src: "/logos/standard-chartered-icon.svg", alt: "Standard Chartered logo", objectClassName: "object-contain p-2.5" },
-  "Commonwealth Bank": { src: "/logos/commbank-diamond.gif", alt: "Commonwealth Bank logo", objectClassName: "object-contain p-2.5" },
-  "Mantra Labs": { src: "/logos/mantra-labs-icon.png", alt: "Mantra Labs logo", objectClassName: "object-contain p-2.5" }
+  "Standard Chartered": { src: assetPath("/logos/standard-chartered-icon.svg"), alt: "Standard Chartered logo", objectClassName: "object-contain p-2.5" },
+  "Commonwealth Bank": { src: assetPath("/logos/commbank-diamond.gif"), alt: "Commonwealth Bank logo", objectClassName: "object-contain p-2.5" },
+  "Mantra Labs": { src: assetPath("/logos/mantra-labs-icon.png"), alt: "Mantra Labs logo", objectClassName: "object-contain p-2.5" }
 };
 
 function getRoleTag(index: number) {

@@ -23,3 +23,12 @@ This project uses a production-leaning Next.js App Router architecture with rout
 - Keep copy and structured data outside components whenever possible.
 - Centralize SEO and brand metadata in `config/`.
 - Prefer shared UI primitives over repeating styles in section files.
+
+## Deployment
+
+The site is configured for static export and GitHub Pages deployment.
+
+- Local build: `npm run build`
+- Output folder: `out/`
+- GitHub Pages workflow: `.github/workflows/pages.yml`
+- Production URL: `https://ayankumar8777.github.io/My_Portfolio`

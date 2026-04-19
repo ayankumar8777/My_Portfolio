@@ -1,13 +1,18 @@
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const defaultSiteUrl = `https://ayankumar8777.github.io${basePath}`;
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? defaultSiteUrl;
+
 export const siteConfig = {
   name: "Ayan | Banking Android Engineer",
   shortName: "Ayan",
   title: "Ayan Kumar Jana | Android Engineer Portfolio",
   description:
     "Android engineer portfolio of Ayan Kumar Jana featuring experience at Standard Chartered, Commonwealth Bank, and Mantra Labs across banking, insurance, payments, and Android product delivery.",
-  url: "http://localhost:3000",
+  url: siteUrl,
+  basePath,
   email: "work.ayan236@gmail.com",
   location: "Bengaluru, Karnataka, India",
-  ogImage: "/og-image.png",
+  ogImage: "/og-image.svg",
   release: {
     versionName: "v1.0.0",
     branchName: "release/v1.0.0"
