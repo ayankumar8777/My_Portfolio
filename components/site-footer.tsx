@@ -6,6 +6,9 @@ export function SiteFooter() {
     <footer className="section-padding pt-10">
       <Container className="flex flex-col items-center justify-center gap-3 border-t border-white/[0.04] pt-8 text-center text-sm text-muted">
         <p>{new Date().getFullYear()} {siteConfig.shortName}. Built with Next.js.</p>
+        <p className="rounded-full border border-white/[0.08] px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">
+          Release {siteConfig.release.versionName}
+        </p>
         <p className="flex flex-wrap items-center justify-center gap-2">
           <span>Built with love from INDIA</span>
           <span className="indian-flag" role="img" aria-label="Indian flag">

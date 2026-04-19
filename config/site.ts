@@ -8,6 +8,10 @@ export const siteConfig = {
   email: "work.ayan236@gmail.com",
   location: "Bengaluru, Karnataka, India",
   ogImage: "/og-image.png",
+  release: {
+    versionName: "v1.0.0",
+    branchName: "release/v1.0.0"
+  },
   keywords: [
     "Ayan Kumar Jana",
     "Android Engineer",
