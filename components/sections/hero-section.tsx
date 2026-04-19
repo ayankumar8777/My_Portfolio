@@ -21,9 +21,8 @@ export function HeroSection() {
           </AnimateIn>
           <AnimateIn delay={0.35}>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
-              I am currently working at Standard Chartered in Bengaluru. Before that, I worked at Commonwealth
-              Bank and Mantra Labs, delivering Android features across identity verification, credit card journeys,
-              insurance modules, payments, service reporting, and customer-facing mobile experiences.
+              I work on Android engineering for regulated and customer-facing products. My background spans banking,
+              insurance, consulting, and freelance delivery, with public summaries kept high-level and non-confidential.
             </p>
           </AnimateIn>
           <AnimateIn delay={0.45}>
@@ -34,8 +33,8 @@ export function HeroSection() {
           </AnimateIn>
           <StaggerContainer className="mt-10 flex flex-col sm:flex-row sm:flex-wrap gap-4" staggerDelay={0.12}>
             {[
-              { label: "Current Company", value: "Standard Chartered" },
-              { label: "Code Review Role", value: "Top contributor" },
+              { label: "Current Domain", value: "Banking technology" },
+              { label: "Engineering Practice", value: "Code review ownership" },
               { label: "Certification", value: "AWS Developer Associate" }
             ].map((item) => (
               <StaggerItem key={item.label} className="flex-1 min-w-[240px]">
@@ -65,14 +64,14 @@ export function HeroSection() {
                     <div className="flex items-center justify-between">
                       <div>
                         <p className="text-xs uppercase tracking-[0.24em] text-muted">Current Role</p>
-                        <p className="mt-2 text-xl font-semibold text-text">Associate Engineer WRB Tech</p>
+                        <p className="mt-2 text-xl font-semibold text-text">Android Banking Engineer</p>
                       </div>
                       <span className="rounded-full bg-accent px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-black">Live</span>
                     </div>
                     <div className="mt-5 grid grid-cols-2 gap-3">
                       <div className="rounded-xl border border-white/[0.04] bg-surfaceAlt p-4">
                         <p className="text-[11px] uppercase tracking-[0.2em] text-muted">Domain</p>
-                        <p className="mt-2 text-sm font-semibold text-text">Multi-country Banking</p>
+                        <p className="mt-2 text-sm font-semibold text-text">Regulated Finance</p>
                       </div>
                       <div className="rounded-xl border border-white/[0.04] bg-surfaceAlt p-4">
                         <p className="text-[11px] uppercase tracking-[0.2em] text-muted">Platform</p>
@@ -100,17 +99,17 @@ export function HeroSection() {
                   </div>
                   <div className="grid gap-4 sm:grid-cols-2">
                     <div className="rounded-2xl border border-white/[0.04] bg-surface p-5">
-                      <p className="text-xs uppercase tracking-[0.24em] text-muted">Worked With</p>
+                      <p className="text-xs uppercase tracking-[0.24em] text-muted">Experience Across</p>
                       <ul className="mt-4 space-y-3 text-sm text-text">
-                        <li className="flex items-center justify-between rounded-xl bg-surfaceAlt px-4 py-3"><span>Standard Chartered</span><span className="font-semibold text-accent">Now</span></li>
-                        <li className="flex items-center justify-between rounded-xl bg-surfaceAlt px-4 py-3"><span>Commonwealth Bank</span><span className="text-highlight">Before</span></li>
-                        <li className="flex items-center justify-between rounded-xl bg-surfaceAlt px-4 py-3"><span>Mantra Labs</span><span className="text-muted">Earlier</span></li>
+                        <li className="flex items-center justify-between rounded-xl bg-surfaceAlt px-4 py-3"><span>Banking technology</span><span className="font-semibold text-accent">Now</span></li>
+                        <li className="flex items-center justify-between rounded-xl bg-surfaceAlt px-4 py-3"><span>Digital banking</span><span className="text-highlight">Before</span></li>
+                        <li className="flex items-center justify-between rounded-xl bg-surfaceAlt px-4 py-3"><span>Insurance products</span><span className="text-muted">Earlier</span></li>
                       </ul>
                     </div>
                     <div className="rounded-2xl border border-accent/15 bg-accent/[0.03] p-5">
                       <p className="text-xs uppercase tracking-[0.24em] text-muted">Delivery Style</p>
                       <p className="mt-3 text-base leading-7 text-text/80">
-                        Android delivery focused on identity verification, banking architecture, code review quality, and dependable customer-facing journeys.
+                        Android delivery focused on secure UX, banking architecture, code review quality, and dependable customer-facing journeys.
                       </p>
                     </div>
                   </div>

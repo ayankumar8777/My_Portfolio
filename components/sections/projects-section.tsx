@@ -8,7 +8,7 @@ export function ProjectsSection() {
   return (
     <SectionShell id="projects">
       <AnimateIn>
-        <SectionHeading eyebrow="Projects" title="Selected work taken from real responsibilities" description="Based on actual banking and insurance work from the resume." />
+        <SectionHeading eyebrow="Projects" title="Selected non-confidential work themes" description="High-level summaries of Android delivery areas without employer-specific implementation or client-sensitive details." />
       </AnimateIn>
       <StaggerContainer className="mt-12 grid gap-6 xl:grid-cols-3" staggerDelay={0.15}>
         {projects.map((project, index) => (

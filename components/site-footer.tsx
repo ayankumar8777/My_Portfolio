@@ -19,6 +19,9 @@ export function SiteFooter() {
             <span className="indian-flag__stripe indian-flag__stripe--green" />
           </span>
         </p>
+        <p className="max-w-3xl text-xs leading-6 text-muted/80">
+          Personal portfolio with high-level, non-confidential summaries. Views and content are my own and do not represent any current or former employer, client, or partner.
+        </p>
       </Container>
     </footer>
   );

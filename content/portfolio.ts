@@ -17,15 +17,15 @@ export const navigation: NavItem[] = [
 ];
 
 export const metrics: Metric[] = [
-  { value: "6+", label: "years of Android engineering across banking, insurance, and client products" },
-  { value: "3", label: "major organisations across banking and digital product delivery" },
-  { value: "10+", label: "high-impact modules delivered across cards, claims, payments, and service flows" }
+  { value: "6+", label: "years of Android engineering across regulated and customer-facing products" },
+  { value: "3", label: "organisation types across banking, insurance, consulting, and freelance delivery" },
+  { value: "10+", label: "customer-facing modules delivered across onboarding, servicing, payments, and support flows" }
 ];
 
 export const heroFocusAreas = [
-  "Identity verification journeys for the Standard Chartered app across multiple countries",
-  "Credit card servicing, payments, claims, renewals, and customer-facing Android flows",
-  "Architecture, code reviews, engineering quality, and scalable Android delivery"
+  "Secure onboarding and account-servicing mobile journeys",
+  "Card, claims, renewal, payments, and customer-support Android flows",
+  "Architecture, code reviews, engineering quality, and scalable delivery"
 ];
 
 export const heroActions: CtaLink[] = [
@@ -36,46 +36,46 @@ export const heroActions: CtaLink[] = [
 export const experiences: ExperienceItem[] = [
   {
     period: "Jan 2026 - Present",
-    title: "Associate Engineer WRB Tech",
-    company: "Standard Chartered",
+    title: "Associate Engineer, Android Banking Technology",
+    company: "Current Banking Employer",
     summary:
-      "Currently working at Standard Chartered in Bengaluru, focused on Android engineering for banking technology with strong ownership in identity verification, architecture quality, and secure customer-facing mobile journeys.",
+      "Currently working in a banking technology role in Bengaluru, focused on Android engineering for secure, reliable, and customer-facing mobile journeys.",
     outcomes: [
-      "Handling identity verification for the Standard Chartered app across multiple countries, helping deliver secure and reliable onboarding and verification experiences.",
-      "Contributing to deeper Android architecture decisions with a focus on scalable implementation, maintainability, and strong engineering structure for banking flows.",
-      "Handling end-to-end release management and deployment pipelines, ensuring stable and reliable application rollouts to millions of banking customers."
+      "Contributing to secure onboarding and verification-related Android flows without exposing internal product, market, or implementation details.",
+      "Supporting Android architecture decisions with a focus on scalable implementation, maintainability, and strong engineering structure for regulated mobile flows.",
+      "Contributing to release readiness, quality checks, and deployment coordination for stable customer-facing application updates."
     ]
   },
   {
     period: "Apr 2024 - Jan 2026",
     title: "Associate Software Engineer Android",
-    company: "Commonwealth Bank",
+    company: "Previous Banking Employer",
     summary:
-      "Worked at Commonwealth Bank building Android banking features and modernizing customer flows for credit card servicing and digital banking experiences.",
+      "Worked in a banking Android role building and modernizing customer-facing card servicing and digital banking experiences.",
     outcomes: [
-      "Migrated the Credit Card Manage Flow from the legacy MBS Android UI to the Campfire design system, modernizing the experience and improving customer engagement.",
-      "Designed and deployed a credit card type switch service to help eligible customers replace current cards through a smoother Bankwest and Qantas-linked journey.",
-      "Recognised as a top contributor in code reviews, providing detailed analysis and actionable architectural suggestions to continuously raise code quality across squads."
+      "Modernized a legacy card-servicing Android experience using an internal design system and improved UI consistency for customers.",
+      "Built service-change journeys that simplified eligible customer requests through clearer Android flows and API-backed interactions.",
+      "Provided detailed code review analysis and architectural suggestions to continuously raise code quality across squad delivery."
     ]
   },
   {
     period: "May 2023 - Apr 2024",
     title: "Senior Software Development Engineer (Android)",
-    company: "Mantra Labs",
+    company: "Digital Product Consultancy",
     summary:
-      "At Mantra Labs, I led Android delivery for Care Health Insurance and handled end-to-end mobile development for important insurance and service modules.",
+      "Led Android delivery for client-facing insurance and service modules while coordinating implementation, review, and release readiness.",
     outcomes: [
-      "Built claims management, service reporting, discount coupon, Google Fit, policy renewal, and medicine ordering modules for the Care Health Insurance app.",
-      "Integrated secure payments in collaboration with PayU's SDK team and improved transaction confidence for users.",
+      "Built insurance-service modules across claims, reporting, wellness, renewal, ordering, and payment-related journeys.",
+      "Integrated payment-related Android flows in coordination with external SDK and product stakeholders.",
       "Mentored junior developers, ran code reviews, supported reporting, and helped maintain efficient project workflows."
     ]
   },
   {
     period: "May 2020 - Apr 2024",
     title: "Software Engineer (Android)",
-    company: "Mantra Labs",
+    company: "Digital Product Consultancy",
     summary:
-      "Progressed through core Android engineering responsibilities at Mantra Labs while contributing to client-facing mobile products in insurance and digital services.",
+      "Progressed through core Android engineering responsibilities while contributing to client-facing mobile products in insurance and digital services.",
     outcomes: [
       "Translated product requirements into production-ready Android features with a focus on reliability and maintainable code.",
       "Helped strengthen delivery quality across releases through hands-on development, testing support, and team collaboration.",
@@ -98,44 +98,44 @@ export const experiences: ExperienceItem[] = [
 
 export const projects: ProjectItem[] = [
   {
-    title: "Multi-country Identity Verification Flow",
-    category: "Standard Chartered",
+    title: "Secure Mobile Onboarding Flow",
+    category: "Banking Android",
     description:
-      "Contributing to identity verification journeys in the Standard Chartered app across multiple countries, with a focus on secure onboarding, verification handling, and stable Android implementation.",
-    impact: "Supports trust-critical banking flows where reliability, architecture quality, and country-specific rollout considerations are important.",
-    stack: ["Kotlin", "Android", "Architecture", "Code Reviews", "Banking Security"]
+      "Contributed to secure onboarding-related Android journeys with a focus on reliability, maintainable implementation, and careful handling of customer-facing states.",
+    impact: "Supports trust-critical regulated flows where reliability, quality, and controlled release readiness are important.",
+    stack: ["Kotlin", "Android", "Architecture", "Code Reviews", "Secure UX"]
   },
   {
-    title: "Credit Card Manage Flow Modernisation",
-    category: "Commonwealth Bank",
+    title: "Card Servicing UI Modernisation",
+    category: "Banking Android",
     description:
-      "Migrated the Credit Card Manage Flow from the legacy MBS Android UI to the Campfire design system, improving the experience for customers using card management services.",
-    impact: "Modernised a legacy banking flow and helped improve usability, consistency, and customer engagement.",
-    stack: ["Kotlin", "Android", "Campfire Design System", "Code Reviews", "Banking UI"]
+      "Modernized a legacy card-servicing Android flow using design-system patterns, improving consistency and maintainability across customer interactions.",
+    impact: "Improved usability, visual consistency, and long-term maintainability for a customer-facing banking journey.",
+    stack: ["Kotlin", "Android", "Design Systems", "Code Reviews", "Banking UI"]
   },
   {
-    title: "Credit Card Type Switch Service",
-    category: "Commonwealth Bank",
+    title: "Card Service Change Journey",
+    category: "Banking Android",
     description:
-      "Designed and deployed a service that helps customers replace current cards with new eligible card types through a smoother digital journey connected with Bankwest and Qantas.",
-    impact: "Improved the service offering and simplified a complex card replacement journey for eligible users.",
+      "Designed and delivered Android screens and service interactions for eligible customer card-service changes through a smoother digital journey.",
+    impact: "Simplified a complex service journey and reduced friction in a regulated customer workflow.",
     stack: ["Kotlin", "Android Services", "API Integration", "Banking Logic", "Collaboration"]
   },
   {
-    title: "Care Health Insurance Android App Modules",
-    category: "Mantra Labs",
+    title: "Insurance Service Android Modules",
+    category: "Insurance Android",
     description:
-      "Led end-to-end Android delivery for claims management, service reporting, coupons, Google Fit integration, policy renewal, medicine ordering, and payment integration for Care Health Insurance.",
+      "Led Android delivery for insurance-service modules including claims, reporting, wellness, renewal, ordering, and payment-related user journeys.",
     impact: "Expanded app capability, improved user convenience, and supported operational goals through multiple customer-facing insurance modules.",
-    stack: ["Kotlin", "Android", "PayU SDK", "Google Fit", "Healthcare App Development"]
+    stack: ["Kotlin", "Android", "SDK Integration", "Wellness Flows", "Insurance Apps"]
   },
   {
-    title: "Engineering Quality & Release Management",
+    title: "Engineering Quality and Release Readiness",
     category: "Cross-functional Leadership",
     description:
-      "Driving code review culture through detailed code analysis, providing deep architectural suggestions, and maintaining strict quality gates. Managed and handled end-to-end release pipelines.",
-    impact: "Significantly raised code health across squads, minimised production bugs through thorough review analysis, and orchestrated smooth, reliable application releases.",
-    stack: ["Code Reviews", "Release Handling", "Quality Analysis", "Architecture Suggestions", "CI/CD"]
+      "Drove code review quality through detailed analysis, architectural suggestions, and practical quality gates while supporting release readiness.",
+    impact: "Improved code health, reduced avoidable defects, and supported smoother application releases without exposing internal release processes.",
+    stack: ["Code Reviews", "Release Readiness", "Quality Analysis", "Architecture Suggestions", "CI/CD"]
   }
 ];
 
@@ -154,18 +154,18 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: "Domain Experience",
-    items: ["Identity Verification", "Banking Apps", "Credit Card Flows", "Insurance Modules", "Payment Integration", "Policy Renewal"]
+    items: ["Secure Onboarding", "Banking Apps", "Card Servicing", "Insurance Modules", "Payment Flows", "Renewal Journeys"]
   },
   {
     title: "Tools & Platforms",
-    items: ["AWS Developer Associate", "GitHub", "Jira", "Azure DevOps", "Cross-team Delivery", "Top Contributor"]
+    items: ["AWS Developer Associate", "GitHub", "Jira", "Azure DevOps", "Cross-team Delivery", "Code Review Ownership"]
   }
 ];
 
 export const aboutParagraphs = [
-  "I am an Android engineer based in Bengaluru, currently working at Standard Chartered after prior experience at Commonwealth Bank and Mantra Labs. My background spans banking, insurance, and Android product delivery for customer-facing applications.",
+  "I am an Android engineer based in Bengaluru, currently working in banking technology after prior experience across banking, insurance, consulting, and freelance Android delivery.",
   "I enjoy turning product requirements, wireframes, and service workflows into stable Android features that are easy to use and resilient in production. My work usually sits at the intersection of user experience, engineering quality, architecture thinking, and team collaboration.",
-  "Beyond writing code, I take strong ownership of engineering standards. I actively drive code reviews by providing detailed analysis and actionable architectural suggestions. I also handle end-to-end app release pipelines to ensure smooth, secure, and reliable deployments."
+  "Beyond writing code, I take strong ownership of engineering standards. I actively support code reviews, architectural discussions, quality checks, and release readiness while keeping public work summaries high-level and non-confidential."
 ];
 
 export const socialLinks: SocialLink[] = [
